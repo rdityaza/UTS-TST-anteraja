@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Integrasi API - Anteraja</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Web Showcase: Integrasi API Platform "Anteraja"</h1>
+        <p>Visualisasi UI berdasarkan data API simulasi.</p>
+    </header>
+
+    <main>
+        <section class="api-section">
+            <h2>1. Simulasi Booking Context: Validasi Alamat Penjemputan</h2>
+            <p>Mensimulasikan proses mengubah input alamat teks menjadi data koordinat (Latitude/Longitude).</p>
+            
+            <div class="input-group">
+                <label for="alamatInput">Masukkan Alamat Penjemputan:</label>
+                <input type="text" id="alamatInput" value="Jalan Ganesha 10, Bandung">
+                <button id="btnGeocode">Validasi Alamat</button>
+            </div>
+
+            <div id="geocodeResult" class="result-card" style="display:none;">
+                </div>
+
+            <details>
+                <summary>Tampilkan Data Teknis</summary>
+                <pre id="geocodeRequest" class="request-viz"></pre>
+                <pre id="geocodeResponse" class="response-viz"></pre>
+            </details>
+        </section>
+
+        <section class="api-section">
+        <h2>2. Simulasi Routing Context: Kalkulasi Rute & ETA</h2>
+        <p>Mensimulasikan perhitungan jarak dan estimasi waktu (ETA) dari Hub Anteraja ke lokasi penjemputan.</p>
+        
+        <div class="input-group">
+            <p><strong>Titik A (Hub):</strong> Gedung Sate (-6.902, 107.618)</p>
+            <p><strong>Titik B (Penjemputan):</strong> ITB (-6.891, 107.610)</p>
+            <button id="btnDirections">Hitung Rute Penjemputan</button>
+        </div>
+
+        <div class="result-container">
+            <div id="directionsResultDist" class="result-card small" style="display:none;"></div>
+            <div id="directionsResultTime" class="result-card small" style="display:none;"></div>
+        </div>
+
+        <details>
+            <summary>Tampilkan Data Teknis</summary>
+            <pre id="directionsRequest" class="request-viz"></pre>
+            <pre id="directionsResponse" class="response-viz"></pre>
+        </details>
+    </section>
+
+        <section class="api-section">
+        <h2>3. Simulasi Shipment Context: Pelacakan Resi Paket</h2>
+        <p>Mensimulasikan halaman "Lacak Paket" (API Call ini disimulasikan karena membutuhkan Secret Key).</p>
+        
+        <div class="input-group">
+            <label for="resiInput">Masukkan No. Resi (Simulasi):</label>
+            <input type="text" id="resiInput" value="001298912345">
+            <label for="kurirSelect">Pilih Kurir:</label>
+            <select id="kurirSelect">
+                <option value="sicepat">SiCepat</option>
+                <option value="jne">JNE</option>
+            </select>
+            <button id="btnWaybill">Lacak Paket</button>
+        </div>
+
+        <div id="waybillResult" class="result-card" style="display:none;">
+            </div>
+
+        <details>
+            <summary>Tampilkan Data Teknis</summary>
+            <pre id="waybillRequest" class="request-viz"></pre>
+            <pre id="waybillResponse" class="response-viz"></pre>
+        </details>
+    </section>

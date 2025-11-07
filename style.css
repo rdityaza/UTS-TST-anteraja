@@ -1,0 +1,182 @@
+/* Import font modern (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --font-family: 'Poppins', sans-serif;
+    --text-light: #ffffff;
+    --text-dark: #e0e0e0;
+    --accent-color: #00bcd4; /* Cyan/Teal */
+    --accent-hover: #0097a7;
+    --code-bg: rgba(29, 39, 53, 0.8);
+    --card-bg: rgba(255, 255, 255, 0.1); /* Kaca Transparan */
+    --card-border: rgba(255, 255, 255, 0.2);
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-light);
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    /* Latar belakang gradient keren */
+    background: linear-gradient(115deg, #1f283e 10%, #371a4f 100%);
+    background-attachment: fixed;
+}
+
+header {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--text-light);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+header p {
+    font-size: 1.15em;
+    color: var(--text-dark);
+    opacity: 0.9;
+}
+
+main {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 0 20px 40px 20px;
+}
+
+/* Ini adalah kartu "Glassmorphism" */
+.api-section {
+    background: var(--card-bg);
+    border-radius: 16px;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px); /* Efek blur kaca buram */
+    -webkit-backdrop-filter: blur(10px);
+    margin-bottom: 32px;
+    padding: 28px;
+}
+
+.api-section h2 {
+    margin-top: 0;
+    color: var(--accent-color);
+    border-bottom: none;
+    padding-bottom: 0;
+    font-size: 1.75em;
+    font-weight: 600;
+}
+
+.api-section p {
+    color: var(--text-dark);
+    opacity: 0.9;
+}
+
+.input-group {
+    margin: 24px 0;
+    display: grid;
+    gap: 12px;
+}
+
+.input-group label {
+    font-weight: 500;
+    font-size: 1.05em;
+}
+
+/* Input field bergaya modern */
+.input-group input[type="text"],
+.input-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+    font-size: 1em;
+    background-color: rgba(0, 0, 0, 0.2);
+    color: var(--text-light);
+    transition: all 0.3s ease;
+}
+
+.input-group input[type="text"]::placeholder {
+    color: var(--text-dark);
+    opacity: 0.7;
+}
+
+.input-group input[type="text"]:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Tombol solid sebagai aksen */
+button {
+    background-color: var(--accent-color);
+    color: #1f283e;
+    font-weight: 700;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    justify-self: start;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+button:hover {
+    background-color: var(--accent-hover);
+    box-shadow: 0 4px 15px rgba(0, 188, 212, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Kartu hasil */
+.result-card {
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.result-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.result-card.small {
+    text-align: center;
+}
+.result-card h3 {
+    margin-top: 0;
+    color: var(--accent-color);
+    font-weight: 600;
+}
+.result-card ul {
+    padding-left: 20px;
+}
+
+/* Tampilan data teknis */
+details {
+    margin-top: 20px;
+}
+summary {
+    cursor: pointer;
+    font-weight: 500;
+    color: var(--accent-color);
+    opacity: 0.9;
+}
+pre {
+    background-color: var(--code-bg);
+    color: #f1f1f1;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95em;
+    border: 1px solid var(--card-border);
+}
